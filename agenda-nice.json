@@ -1,287 +1,407 @@
 {
   "city": "Nice",
-  "month": "2026-11",
-  "updatedAt": "2026-11-05",
+  "month": "2026-12",
+  "updatedAt": "2026-12-02",
   "events": [
     {
-      "id": "danse-dans-les-jardins-m-2026-11-02-1030",
-      "title": "Danse dans les jardins — Moov’Dance",
-      "category": "sport",
-      "date": "2026-11-02T10:30:00",
-      "location": "Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)",
-      "description": "Danse dans les jardins Cours de Moov’Dance Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h30-12h : Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)"
-    },
-    {
-      "id": "cours-de-percussions-bre-2026-11-02-1600",
-      "title": "Cours de « Percussions brésiliennes »",
-      "category": "atelier",
-      "date": "2026-11-02T16:00:00",
-      "location": "Centre Animanice « Tour Gorbella » - 63 boulevard Gorbella - Nice",
-      "description": "Cours de « Percussions brésiliennes » Batucada L'apprentissage des percussions de la Batucada permet de pratiquer la musique d'une manière ludique. Lors des initiations aux percussions brésiliennes, les participants apprennent à jouer un de"
-    },
-    {
-      "id": "atelier-bien-etre-par-le-2026-11-03-1000",
-      "title": "Atelier bien-être par le mouvement",
-      "category": "sante",
-      "date": "2026-11-03T10:00:00",
-      "location": "Mieux gérer le stress et les émotions du quotidien, favoriser la détente et le bien-être corporel, renforcer l’estime de",
-      "description": "Atelier bien-être par le mouvement Maison des seniors - Port république La Maison des Seniors Port République vous propose un cycle d'ateliers, ludiques et conviviaux pour prendre soin de votre corps et de votre bien-être. Tous les mardis d"
-    },
-    {
-      "id": "theatre-francis-gag-2026-11-03-1430",
-      "title": "Théâtre Francis Gag",
-      "category": "culture",
-      "date": "2026-11-03T14:30:00",
-      "location": "Théâtre Francis Gag - 4 Rue de la Croix - Nice",
-      "description": "Théâtre Francis Gag Spectacle « Rallumer le feu » Revivez toute une époque au Théâtre Francis Gag avec « Rallumer le feu », un spectacle d’imitations bluffant et haut en couleur . Sur scène, le talentueux Thibaud Choplin incarne l'énergie, "
-    },
-    {
-      "id": "club-de-lecture-en-itali-2026-11-04-1030",
-      "title": "Club de Lecture en Italien",
-      "category": "culture",
-      "date": "2026-11-04T10:30:00",
-      "location": "12 rue Scaliero - Nice",
-      "description": "Club de Lecture en Italien Maison des seniors - Port république Club de lecture en italien : La maison des seniors PORT REPUBLIQUE vous propose de venir échanger et partager autour d'une œuvre incontournable de la littérature italienne. La "
-    },
-    {
-      "id": "danse-dans-les-jardins-c-2026-11-05-1000",
-      "title": "Danse dans les jardins — Capoeira",
-      "category": "sport",
-      "date": "2026-11-05T10:00:00",
-      "location": "Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice",
-      "description": "Danse dans les jardins Cours de capoeira Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h : Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice"
-    },
-    {
-      "id": "tous-au-cinema-2026-11-10-1000",
-      "title": "Tous au cinéma",
-      "category": "culture",
-      "date": "2026-11-10T10:00:00",
-      "location": "Cinéma PATHE Gare du Sud : 6 allée Philippe Seguin - Nice",
-      "description": "Tous au cinéma \" L’affaire Marie-Claire\" : Histoire vraie Réalisé par : Lauriane Escaffre et Yvo Muller. Avec Charlotte Gainsbourg, Cécile de France, Grégory Gadebois. En 1972, une jeune femme mineure Marie-Claire Chevalier, qui a avorté ap"
-    },
-    {
-      "id": "danse-dans-les-jardins-c-2026-11-10-1000",
-      "title": "Danse dans les jardins — Country",
-      "category": "sport",
-      "date": "2026-11-10T10:00:00",
-      "location": "Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice",
-      "description": "Danse dans les jardins Cours de Country Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice"
-    },
-    {
-      "id": "bal-a-cimiez-2026-11-10-1430",
+      "id": "bal-a-cimiez-2026-12-01-1430",
       "title": "Bal à Cimiez",
       "category": "social",
-      "date": "2026-11-10T14:30:00",
+      "date": "2026-12-01T14:30:00",
       "location": "AnimaNice Cimiez - 49 avenue de la Marne - Nice",
-      "description": "Bal à Cimiez Animation musicale et dansante. Animé par Pascal Palomba. Profitez d'une après-midi dansante au sein de l'AnimaNice de Cimiez. 14h30-16h30 : AnimaNice Cimiez - 49 avenue de la Marne - Nice Accès à la salle : fermeture des porte"
+      "description": "Bal à Cimiez Animation musicale et dansante. Animé par Pascal Palomba 14h30-16h30 : AnimaNice Cimiez - 49 avenue de la Marne - Nice Accès à la salle : fermeture des portes 15 mn avant le début du bal."
     },
     {
-      "id": "danse-dans-les-jardins-c-2026-11-12-1000",
-      "title": "Danse dans les jardins — Capoeira",
-      "category": "sport",
-      "date": "2026-11-12T10:00:00",
-      "location": "Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice",
-      "description": "Danse dans les jardins Cours de capoeira Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h : Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice"
+      "id": "dejeuner-au-restaurant-d-2026-12-02-1200",
+      "title": "Déjeuner au restaurant d’application « Les galets »",
+      "category": "atelier",
+      "date": "2026-12-02T12:00:00",
+      "location": "163 boulevard René Cassin - Nice",
+      "description": "Déjeuner au restaurant d’application « Les galets » Restaurant les Galets Le cadre est épuré, en lien avec la typicité de cet espace pédagogique, réservé aux élèves de niveau \"seconde\". Une cuisine simple et gourmande est proposée à travers"
     },
     {
-      "id": "danse-dans-les-jardins-d-2026-11-12-1000",
-      "title": "Danse dans les jardins — Du monde",
-      "category": "sport",
-      "date": "2026-11-12T10:00:00",
-      "location": "Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)",
-      "description": "Danse dans les jardins Cours de danse du monde Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h00-11h30 : Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)"
+      "id": "reunion-d-information-so-2026-12-03-1000",
+      "title": "Réunion d’information : « SOS AMITIE »",
+      "category": "social",
+      "date": "2026-12-03T10:00:00",
+      "location": "OMNS - 19 rue Gioffredo - Nice",
+      "description": "Réunion d’information : « SOS AMITIE » Echange d’informations. Présentation des missions de l'association SOS Amitié Si vous aimez les mots et les échanges, si vous êtes attentif aux autres, si vous avez quelques heures disponibles chaque s"
     },
     {
-      "id": "cours-de-dessin-aquarell-2026-11-13-1030",
+      "id": "tous-au-cinema-2026-12-04-0130",
+      "title": "Tous au cinéma",
+      "category": "culture",
+      "date": "2026-12-04T01:30:00",
+      "location": "5 euros Se présenter au cinéma 30 minutes avant la séance afin de régler la place (prévoir l'appoint). 13h30 : Cinéma Le",
+      "description": "Tous au cinéma \" Claude \" - Comédie 1h30 De Clément Michel. Avec Valérie Donzelli, Kyan Khojandi, André Dussolier. Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde a"
+    },
+    {
+      "id": "initiation-aux-gestes-de-2026-12-04-0230",
+      "title": "Initiation aux gestes de premiers secours",
+      "category": "atelier",
+      "date": "2026-12-04T02:30:00",
+      "location": "12 rue Scaliero - Nice",
+      "description": "Initiation aux gestes de premiers secours Maison des seniors - Port république La Maison des seniors PORT-REPUBLIQUE vous propose un atelier d'une durée de 02h30 pour apprendre les réflexes essentiels pour réagir en cas d'urgence ! Une init"
+    },
+    {
+      "id": "cours-de-dessin-aquarell-2026-12-04-1030",
       "title": "Cours de dessin/aquarelle (en extérieur) — Dessin à main levée dans les q",
       "category": "atelier",
-      "date": "2026-11-13T10:30:00",
-      "location": "Rendez-vous au niveau de l'esplanade et du belvédère La Bourgada. Depuis le haut du jardin en terrasse (installé sur l'a",
+      "date": "2026-12-04T10:30:00",
+      "location": "Place Rossetti à côté de la fontaine.",
       "description": "Cours de dessin/aquarelle (en extérieur) Cours de dessin à main levée dans les quartiers de la ville de Nice. Matériel à prévoir : Crayon à papier, gomme, feutre noir indélébile (résistant à l'eau), petite palette d'aquarelle, eau et récipi"
     },
     {
-      "id": "visite-de-la-verrerie-bi-2026-11-13-1315",
-      "title": "Visite de la Verrerie Biot",
-      "category": "atelier",
-      "date": "2026-11-13T13:15:00",
-      "location": "",
-      "description": "Visite de la Verrerie Biot Visite privée et guidée La première verrerie biotoise, créée en 1956 sur l’impulsion d’Éloi Monod, présente aujourd’hui des ateliers, des galeries et une vaste boutique pour faire découvrir l’art verrier qui symbo"
-    },
-    {
-      "id": "danse-dans-les-jardins-m-2026-11-16-1030",
+      "id": "danse-dans-les-jardins-m-2026-12-07-1030",
       "title": "Danse dans les jardins — Moov’Dance",
       "category": "sport",
-      "date": "2026-11-16T10:30:00",
-      "location": "Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)",
-      "description": "Danse dans les jardins Cours de Moov’Dance Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h30-12h : Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)"
+      "date": "2026-12-07T10:30:00",
+      "location": "Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc – Nice)",
+      "description": "Danse dans les jardins Cours de Moov’Dance Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h30-12h : Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc – Nice)"
     },
     {
-      "id": "les-lundis-de-la-science-2026-11-16-1400",
-      "title": "Les lundis de la science : Conférence « Science pour Tous 06 »",
-      "category": "culture",
-      "date": "2026-11-16T14:00:00",
-      "location": "OMNS - 19 rue Gioffredo - Nice",
-      "description": "Les lundis de la science : Conférence « Science pour Tous 06 » L’Homme et l’abeille, une histoire plurimillénaire racontée par la chimie et les poteries. Invité : Martine Regert est directrice de recherche au CNRS au CEPAM (laboratoire Cult"
-    },
-    {
-      "id": "cours-de-percussions-bre-2026-11-16-1600",
-      "title": "Cours de « Percussions brésiliennes »",
+      "id": "atelier-percussions-bres-2026-12-07-1600",
+      "title": "Atelier « Percussions brésiliennes »",
       "category": "atelier",
-      "date": "2026-11-16T16:00:00",
+      "date": "2026-12-07T16:00:00",
       "location": "Centre Animanice « Tour Gorbella » - 63 boulevard Gorbella - Nice",
-      "description": "Cours de « Percussions brésiliennes » Batucada L'apprentissage des percussions de la Batucada permet de pratiquer la musique d'une manière ludique. Lors des initiations aux percussions brésiliennes, les participants apprennent à jouer un de"
+      "description": "Atelier « Percussions brésiliennes » Batucada L'apprentissage des percussions de la Batucada permet de pratiquer la musique d'une manière ludique. Lors des initiations aux percussions brésiliennes, les participants apprennent à jouer un des"
     },
     {
-      "id": "reunion-d-information-ni-2026-11-17-1400",
-      "title": "Réunion d’information : « Nice bénévolat, une action citoyenne »",
-      "category": "social",
-      "date": "2026-11-17T14:00:00",
-      "location": "OMNS - 19 rue Gioffredo - Nice",
-      "description": "Réunion d’information : « Nice bénévolat, une action citoyenne » Parlez plutôt que juger : découvrez la conciliation de justice. Le bénévolat, une action citoyenne. Vous avez envie de vous rendre utile ? Vous avez envie de rencontrer des pe"
+      "id": "atelier-fraudes-et-arnaq-2026-12-08-0900",
+      "title": "Atelier Fraudes et Arnaques",
+      "category": "atelier",
+      "date": "2026-12-08T09:00:00",
+      "location": "12 rue Scaliero - Nice",
+      "description": "Atelier Fraudes et Arnaques Maison des seniors - Port république Afin de mieux comprendre les risques liés au numérique et de s’en prémunir, la Maison des Seniors Port République accueillera dans ses locaux un professionnel qualifié de l’AS"
     },
     {
-      "id": "karaoke-bal-au-casino-ru-2026-11-17-1430",
-      "title": "Karaoké/Bal au Casino Ruhl",
-      "category": "sport",
-      "date": "2026-11-17T14:30:00",
-      "location": "1 Promenade des Anglais - Nice",
-      "description": "Karaoké/Bal au Casino Ruhl Grand bal/karaoké - Animation musicale et dansante. Animé par Pascal Palomba. Venez danser et chanter toute l'après-midi dans le cadre idyllique du Casino Ruhl. 14h30-17h30 : 1 Promenade des Anglais - Nice Accès à"
-    },
-    {
-      "id": "randonnee-2026-11-18-0800",
-      "title": "Randonnée :",
-      "category": "sport",
-      "date": "2026-11-18T08:00:00",
-      "location": "départ en car de Nice - Rendez-vous devant l'arrêt de bus du lycée \"Masséna\" (avenue Félix Faure).",
-      "description": "Randonnée : Randonnée à la « Caldeira de Maure Vieil » : Dénivelés négatif 170 m / positif 170 m, 7 km. Paysages façonnés par le volcanisme, la randonnée nous mènera sur les traces du passé géologique et son exploitation, dans une forêt typ"
-    },
-    {
-      "id": "villa-ephrussi-de-rothsc-2026-11-18-0915",
+      "id": "villa-ephrussi-de-rothsc-2026-12-08-0915",
       "title": "Villa Ephrussi de Rothschild :",
       "category": "culture",
-      "date": "2026-11-18T09:15:00",
+      "date": "2026-12-08T09:15:00",
       "location": "",
       "description": "Villa Ephrussi de Rothschild : Visite privée et guidée. Au cœur de la verdoyante presqu’île de Saint-Jean-Cap-Ferrat se dresse un somptueux édifice aux façades roses du début du XIX siècle, entouré de huit magnifiques jardins où il fait bon"
     },
     {
-      "id": "maison-de-l-environnemen-2026-11-18-1400",
-      "title": "Maison de l’Environnement",
-      "category": "culture",
-      "date": "2026-11-18T14:00:00",
-      "location": "31 avenue de Castellane - Nice",
-      "description": "Maison de l’Environnement Visite privée et guidée de l’exposition sur la petite tournée du climat. Un focus sur le changement climatique et l'érosion de la biodiversité sous 3 angles sur notre belle terre : Les mécanismes du climat et de l'"
-    },
-    {
-      "id": "danse-dans-les-jardins-c-2026-11-19-1000",
-      "title": "Danse dans les jardins — Capoeira",
-      "category": "sport",
-      "date": "2026-11-19T10:00:00",
-      "location": "Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice",
-      "description": "Danse dans les jardins Cours de capoeira Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h : Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice"
-    },
-    {
-      "id": "reunion-d-information-ag-2026-11-19-1000",
-      "title": "Réunion d’information « AGIRC-ARRCO »",
-      "category": "sport",
-      "date": "2026-11-19T10:00:00",
-      "location": "OMNS - 19 rue Gioffredo - Nice",
-      "description": "Réunion d’information « AGIRC-ARRCO » Vous souhaitez mieux comprendre le fonctionnement du système de retraite, connaître les règles du régime complémentaire Agirc Arrco, apprendre à estimer votre future pension ou réaliser vos démarches en"
-    },
-    {
-      "id": "danse-dans-les-jardins-d-2026-11-19-1000",
-      "title": "Danse dans les jardins — Du monde",
-      "category": "sport",
-      "date": "2026-11-19T10:00:00",
-      "location": "Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)",
-      "description": "Danse dans les jardins Cours de danse du monde Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)"
-    },
-    {
-      "id": "tous-au-cinema-2026-11-19-1330",
-      "title": "Tous au cinéma",
-      "category": "social",
-      "date": "2026-11-19T13:30:00",
-      "location": "Cinéma Les Variétés : 5, boulevard Victor Hugo - Nice",
-      "description": "Tous au cinéma \" Camembert au choix ! \" - comédie De Matthieu Rumani, Nicolas Slomka. Avec Kristin Scott Thomas, Guillermo Guiz, Anaïde Rozam. Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie"
-    },
-    {
-      "id": "initiation-aux-gestes-de-2026-11-20-0230",
-      "title": "Initiation aux gestes de premiers secours",
-      "category": "atelier",
-      "date": "2026-11-20T02:30:00",
-      "location": "12 rue Scaliero - Nice",
-      "description": "Initiation aux gestes de premiers secours Maison des seniors - Port république Gestes de premiers secours : La Maison des seniors PORT-REPUBLIQUE vous propose un atelier d'une durée de 02h30 pour apprendre les réflexes essentiels pour réagi"
-    },
-    {
-      "id": "cours-de-dessin-aquarell-2026-11-20-1030",
-      "title": "Cours de dessin/aquarelle (en extérieur) — Dessin à main levée dans les q",
-      "category": "atelier",
-      "date": "2026-11-20T10:30:00",
-      "location": "Rendez-vous à côté du Kiosque - Colline du Château - Nice",
-      "description": "Cours de dessin/aquarelle (en extérieur) Cours de dessin à main levée dans les quartiers de la ville de Nice. Matériel à prévoir : Crayon à papier, gomme, feutre noir indélébile (résistant à l'eau), petite palette d'aquarelle, eau et récipi"
-    },
-    {
-      "id": "reunion-d-information-am-2026-11-23-1000",
-      "title": "Réunion d’information « Ambassade du tri sélectif »",
-      "category": "social",
-      "date": "2026-11-23T10:00:00",
-      "location": "OMNS - 19 rue Gioffredo - Nice",
-      "description": "Réunion d’information « Ambassade du tri sélectif » La gestion des déchets est essentielle pour un avenir durable dans nos communautés. L'Unité Ambassade du tri et de la Collecte de la Métropole Nice Côte d'Azur invite les seniors à découvr"
-    },
-    {
-      "id": "danse-dans-les-jardins-c-2026-11-24-1000",
+      "id": "danse-dans-les-jardins-c-2026-12-08-1000",
       "title": "Danse dans les jardins — Country",
       "category": "sport",
-      "date": "2026-11-24T10:00:00",
-      "location": "Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)",
-      "description": "Danse dans les jardins Cours de Country Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la statue du square Leclerc à Nice)"
+      "date": "2026-12-08T10:00:00",
+      "location": "Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice",
+      "description": "Danse dans les jardins Cours de Country Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice"
     },
     {
-      "id": "musee-national-du-sport-2026-11-25-1000",
-      "title": "Musée National du Sport et du Stade Allianz",
+      "id": "presentation-de-l-associ-2026-12-08-1400",
+      "title": "Présentation de l’association EGEE « Entente des Générations pour l'Emploi et l'Education ",
+      "category": "social",
+      "date": "2026-12-08T14:00:00",
+      "location": "OMNS - 19 rue Gioffredo - Nice",
+      "description": "Venez rencontrer l’association « Entente des Générations pour l’Emploi et l’Éducation » (EGEE), qui composée d'experts retraités (notaires, promoteurs), vous propose une réunion d'information ayant pour thème : \" Patrimoine, donations et su"
+    },
+    {
+      "id": "musee-national-du-sport-2026-12-09-1000",
+      "title": "Musée National du Sport",
       "category": "culture",
-      "date": "2026-11-25T10:00:00",
+      "date": "2026-12-09T10:00:00",
       "location": "6 Allée Camille Muffat – Nice Merci de vous présenter à l’extérieur du bâtiment 10 mn avant le début de la visite.",
-      "description": "Musée National du Sport et du Stade Allianz Visite privée et guidée. Visite privée et guidée des expositions du musée. 10h : 6 Allée Camille Muffat – Nice Merci de vous présenter à l’extérieur du bâtiment 10 mn avant le début de la visite."
+      "description": "Musée National du Sport Visite privée et guidée. Visite privée et guidée des expositions du musée. 10h : 6 Allée Camille Muffat – Nice Merci de vous présenter à l’extérieur du bâtiment 10 mn avant le début de la visite."
     },
     {
-      "id": "danse-dans-les-jardins-c-2026-11-26-1000",
-      "title": "Danse dans les jardins — Capoeira",
+      "id": "dejeuner-au-restaurant-d-2026-12-09-1200",
+      "title": "Déjeuner au restaurant d’application « La Prom »",
+      "category": "atelier",
+      "date": "2026-12-09T12:00:00",
+      "location": "163 boulevard René Cassin - Nice",
+      "description": "Déjeuner au restaurant d’application « La Prom » Restaurant la Prom Le cadre est épuré, en lien avec la typicité de cet espace pédagogique, réservé aux élèves de niveau \"seconde\". Une cuisine simple et gourmande est proposée à travers un me"
+    },
+    {
+      "id": "randonnee-2026-12-10-0800",
+      "title": "Randonnée :",
       "category": "sport",
-      "date": "2026-11-26T10:00:00",
-      "location": "Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice",
-      "description": "Danse dans les jardins Cours de capoeira Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h : Jardin Auguste Verola, Avenue Auguste Verola, Saint Isidore - Nice"
+      "date": "2026-12-10T08:00:00",
+      "location": "départ en car de Nice - Rendez-vous devant l'arrêt de bus du lycée \"Masséna\" (avenue Félix Faure).",
+      "description": "Randonnée : Randonnée à la « Esterel, rocher des Monges et Notre-Dame d’Afrique » : Dénivelés négatif 250 / positif 300 m, 8 km. Entre mer bleu azur et roche orangée, l’Esterel et son relief dentelé nous mènera jusqu’au rocher des Monges et"
     },
     {
-      "id": "tous-au-cinema-2026-11-26-1345",
+      "id": "presentation-du-reseau-d-2026-12-10-1000",
+      "title": "Présentation du réseau de transport de la Régie Ligne d’Azur",
+      "category": "atelier",
+      "date": "2026-12-10T10:00:00",
+      "location": "OMNS - 19 rue Gioffredo – Nice",
+      "description": "Seront abordés au cours de cette session d'information la tarification, les canaux de vente, les outils numériques, ainsi que les nouveautés et astuces pour acheter son abonnement et réaliser les meilleures économies dans les déplacements e"
+    },
+    {
+      "id": "danse-dans-les-jardins-d-2026-12-10-1000",
+      "title": "Danse dans les jardins — Du monde",
+      "category": "sport",
+      "date": "2026-12-10T10:00:00",
+      "location": "Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice",
+      "description": "Danse dans les jardins Cours de danse du monde Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - N"
+    },
+    {
+      "id": "reunion-d-information-cp-2026-12-10-1330",
+      "title": "Réunion d’information : « CPAM »",
+      "category": "sante",
+      "date": "2026-12-10T13:30:00",
+      "location": "OMNS - 19 rue Gioffredo - Nice",
+      "description": "Réunion d’information : « CPAM » Echange d’informations. Ce temps d'information et d'échange vous permettra de découvrir des services utiles et souvent méconnus, conçu pour faciliter votre quotidien et votre accès aux soins : Prévention san"
+    },
+    {
+      "id": "tous-au-cinema-2026-12-10-1345",
       "title": "Tous au cinéma",
       "category": "culture",
-      "date": "2026-11-26T13:45:00",
+      "date": "2026-12-10T13:45:00",
       "location": "Cinéma MEGARAMA - Avenue François Mitterrand - Nice",
-      "description": "Tous au cinéma \" Mon beau père, ma belle-fille et moi \" - comédie Réalisé par : John Hamburg. Avec Robert De Niro, Owen Wilson, Ben Stiller de John Hamburg Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'ép"
+      "description": "Tous au cinéma \" Changer l’eau des fleurs \" - Drame Réalisé par : Jean-Pierre Jeunet. Avec Leïla Bekhti, Matthias Schoenaerts, Melvil Poupaud. Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien e"
     },
     {
-      "id": "reunion-d-information-ag-2026-11-26-1400",
-      "title": "Réunion d’information « AGIRC-ARRCO »",
-      "category": "sante",
-      "date": "2026-11-26T14:00:00",
+      "id": "club-de-lecture-en-itali-2026-12-11-1030",
+      "title": "Club de Lecture en Italien",
+      "category": "culture",
+      "date": "2026-12-11T10:30:00",
+      "location": "12 rue Scaliero - Nice",
+      "description": "Club de Lecture en Italien Maison des seniors - Port république Autour de l'œuvre Marcovaldo ou les saisons en ville d'Italo Calvino, ce club de lecture en ITALIEN explorera la thématique de la vie urbaine à travers le regard poétique, sens"
+    },
+    {
+      "id": "visite-de-la-verrerie-bi-2026-12-11-1315",
+      "title": "Visite de la Verrerie Biot",
+      "category": "atelier",
+      "date": "2026-12-11T13:15:00",
+      "location": "",
+      "description": "Visite de la Verrerie Biot Visite privée et guidée La première verrerie biotoise, créée en 1956 sur l’impulsion d’Éloi Monod, présente aujourd’hui des ateliers, des galeries et une vaste boutique pour faire découvrir l’art verrier qui symbo"
+    },
+    {
+      "id": "les-lundis-de-la-science-2026-12-14-1400",
+      "title": "Les lundis de la science : Conférence « Science pour Tous 06 »",
+      "category": "social",
+      "date": "2026-12-14T14:00:00",
       "location": "OMNS - 19 rue Gioffredo - Nice",
-      "description": "Réunion d’information « AGIRC-ARRCO » Vous êtes retraité ou futur retraité ? Découvrez les services d'accompagnement et de prévention de l'Agirc-Arrco ! Ne manquez pas notre rendez-vous exclusif pour tout savoir sur les offres essentielles "
+      "description": "Les lundis de la science : Conférence « Science pour Tous 06 » Climats et population : quels types d’enjeux ? Invité : Jean-Pierre Lozato-Giotart est professeur honoraire Paris III Sorbonne, Agrégé de Géographie, Docteur d’État (Sorbonne) Q"
     },
     {
-      "id": "bal-au-palais-de-la-medi-2026-11-26-1430",
+      "id": "dejeuner-au-restaurant-d-2026-12-16-1200",
+      "title": "Déjeuner au restaurant d’application « Les galets »",
+      "category": "atelier",
+      "date": "2026-12-16T12:00:00",
+      "location": "163 boulevard René Cassin - Nice",
+      "description": "Déjeuner au restaurant d’application « Les galets » Restaurant les Galets Le cadre est épuré, en lien avec la typicité de cet espace pédagogique, réservé aux élèves de niveau \"seconde\". Une cuisine simple et gourmande est proposée à travers"
+    },
+    {
+      "id": "danse-dans-les-jardins-d-2026-12-17-1000",
+      "title": "Danse dans les jardins — Du monde",
+      "category": "sport",
+      "date": "2026-12-17T10:00:00",
+      "location": "Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - Nice",
+      "description": "Danse dans les jardins Cours de danse du monde Perfectionnement des nouvelles chorégraphies dans le cadre de démonstrations dans l’année. 10h-11h30 : Promenade du Paillon (rdv devant la tortue au jardin d’enfants, près du square Leclerc - N"
+    },
+    {
+      "id": "bal-au-palais-de-la-medi-2026-12-17-1430",
       "title": "Bal au Palais de la Méditerranée",
-      "category": "sport",
-      "date": "2026-11-26T14:30:00",
+      "category": "social",
+      "date": "2026-12-17T14:30:00",
       "location": "15 Promenade des Anglais - Nice",
-      "description": "Bal au Palais de la Méditerranée Animation musicale et dansante. Venez danser dans le cadre idyllique du Palais de la Méditerranée. 14h30-16h30 : 15 Promenade des Anglais - Nice Accès à la salle : fermeture des portes 15 mn avant le début d"
+      "description": "Bal au Palais de la Méditerranée Animation musicale et dansante. Animé par Pascal Palomba 14h30-16h30 : 15 Promenade des Anglais - Nice Accès à la salle : fermeture des portes 15 mn avant le début du bal."
     },
     {
-      "id": "karaoke-2026-11-27-1400",
+      "id": "karaoke-2026-12-18-1400",
       "title": "Karaoké",
-      "category": "sport",
-      "date": "2026-11-27T14:00:00",
+      "category": "culture",
+      "date": "2026-12-18T14:00:00",
       "location": "2 rue Antonia Augusta - Nice",
-      "description": "Karaoké Maison des seniors - Pasteur L'équipe de la maison des Seniors de Pasteur, est heureuse de vous retrouver pour partager à nouveaux des moments de joie et de bonne humeur autour d'une après-midi de chants et de danses. 14h : 2 rue An"
+      "description": "Karaoké Maison des seniors - Pasteur La Maison des Seniors de Pasteur est fière de vous convier au dernier karaoké de l’année. Comme d'habitude, la bonne humeur et la convivialité seront présentes. Venez faire la fête avec nous ! 14h : 2 ru"
+    },
+    {
+      "id": "scrabble-et-rami-2026-12-21-1330",
+      "title": "Scrabble et Rami",
+      "category": "culture",
+      "date": "2026-12-21T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Scrabble et Rami Maison des seniors – Port -République Après-midi SCRABBLE et RAMI : Venez partager un moment convivial en jouant au scrabble ou au rami à la maison des seniors. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-21-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-21T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "tricot-et-papotage-2026-12-21-1330",
+      "title": "Tricot et Papotage",
+      "category": "culture",
+      "date": "2026-12-21T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Tricot et Papotage Maison des seniors – Le Ray Après-midi tricot et papotage : Venez passer un moment convivial autour du tricot où vous pourrez partager des trucs et astuces 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "echecs-en-autonomie-2026-12-22-1330",
+      "title": "Echecs en autonomie",
+      "category": "culture",
+      "date": "2026-12-22T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Echecs en autonomie Maison des seniors – Port -République Après-midi ECHECS en autonomie : Venez partager un moment convivial en rencontrant d'autres joueurs d'échecs. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "karaoke-2026-12-22-1400",
+      "title": "Karaoké",
+      "category": "culture",
+      "date": "2026-12-22T14:00:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Karaoké Maison des seniors – Le Ray Karaoké de fin d'année : La Maison des seniors LE RAY vous accueille pour partager un karaoké pour célébrer les fêtes de fin d'année. 14h-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-23-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-23T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "tricot-et-papotage-2026-12-23-1330",
+      "title": "Tricot et Papotage",
+      "category": "culture",
+      "date": "2026-12-23T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Tricot et Papotage Maison des seniors – Le Ray Après-midi tricot et papotage : Venez passer un moment convivial autour du tricot où vous pourrez partager des trucs et astuces 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "scrabble-et-rami-2026-12-23-1330",
+      "title": "Scrabble et Rami",
+      "category": "culture",
+      "date": "2026-12-23T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Scrabble et Rami Maison des seniors – Port -République Après-midi SCRABBLE et RAMI : Venez partager un moment convivial en jouant au scrabble ou au rami à la maison des seniors. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "echecs-en-autonomie-2026-12-24-1330",
+      "title": "Echecs en autonomie",
+      "category": "culture",
+      "date": "2026-12-24T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Echecs en autonomie Maison des seniors – Port -République Après-midi ECHECS en autonomie : Venez partager un moment convivial en rencontrant d'autres joueurs d'échecs. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-24-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-24T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "tricot-et-papotage-2026-12-24-1330",
+      "title": "Tricot et Papotage",
+      "category": "culture",
+      "date": "2026-12-24T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Tricot et Papotage Maison des seniors – Le Ray Après-midi tricot et papotage : Venez passer un moment convivial autour du tricot où vous pourrez partager des trucs et astuces 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "conseils-maquillage-et-m-2026-12-28-1000",
+      "title": "Conseils maquillage et mise en beauté",
+      "category": "culture",
+      "date": "2026-12-28T10:00:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Conseils maquillage et mise en beauté Maison des seniors – Port -République CONSEILS MAQUILLAGE ET MISE EN BEAUTE : La maison des seniors PORT REPUBLIQUE vous propose de participer à une matinée consacrée à vous accompagner dans la réalisat"
+    },
+    {
+      "id": "scrabble-et-rami-2026-12-28-1330",
+      "title": "Scrabble et Rami",
+      "category": "culture",
+      "date": "2026-12-28T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Scrabble et Rami Maison des seniors – Port -République Après-midi SCRABBLE et RAMI : Venez partager un moment convivial en jouant au scrabble ou au rami à la maison des seniors. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-28-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-28T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "atelier-creatif-2026-12-28-1400",
+      "title": "Atelier créatif",
+      "category": "atelier",
+      "date": "2026-12-28T14:00:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Atelier créatif Maison des seniors – Le Ray Venez partager un moment de créativité dans une ambiance chaleureuse et repartez avec votre propre création pour célébrer le passage à la nouvelle année ! 14h-16h30 : 4 rue Charles Baudelaire - Ni"
+    },
+    {
+      "id": "tous-au-cinema-2026-12-29-1000",
+      "title": "Tous au cinéma",
+      "category": "culture",
+      "date": "2026-12-29T10:00:00",
+      "location": "Cinéma PATHE Gare du Sud : 6 allée Philippe Seguin - Nice",
+      "description": "Tous au cinéma \" I play Rocky\" : Biopic Réalisé par : Peter Farrelly. Avec Anthony Ippolito, Matt Dillon, AnnaSophia Robb. L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement des"
+    },
+    {
+      "id": "conseils-maquillage-et-m-2026-12-29-1000",
+      "title": "Conseils maquillage et mise en beauté",
+      "category": "culture",
+      "date": "2026-12-29T10:00:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Conseils maquillage et mise en beauté Maison des seniors – Port -République CONSEILS MAQUILLAGE ET MISE EN BEAUTE : La maison des seniors PORT REPUBLIQUE vous propose de participer à une matinée consacrée à vous accompagner dans la réalisat"
+    },
+    {
+      "id": "echecs-en-autonomie-2026-12-29-1330",
+      "title": "Echecs en autonomie",
+      "category": "culture",
+      "date": "2026-12-29T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Echecs en autonomie Maison des seniors – Port -République Après-midi ECHECS en autonomie : Venez partager un moment convivial en rencontrant d'autres joueurs d'échecs. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "scrabble-et-rami-2026-12-30-1330",
+      "title": "Scrabble et Rami",
+      "category": "culture",
+      "date": "2026-12-30T13:30:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Scrabble et Rami Maison des seniors – Port -République Après-midi SCRABBLE et RAMI : Venez partager un moment convivial en jouant au scrabble ou au rami à la maison des seniors. 13h30-16h30 : 12 rue Scaliéro - Nice"
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-30-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-30T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "atelier-creatif-2026-12-30-1400",
+      "title": "Atelier créatif",
+      "category": "atelier",
+      "date": "2026-12-30T14:00:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Atelier créatif Maison des seniors – Le Ray Venez partager un moment de créativité dans une ambiance chaleureuse et repartez avec votre propre création pour célébrer le passage à la nouvelle année ! 14h-16h30 : 4 rue Charles Baudelaire - Ni"
+    },
+    {
+      "id": "atelier-les-coquettes-2026-12-31-1000",
+      "title": "Atelier : « Les coquettes »",
+      "category": "atelier",
+      "date": "2026-12-31T10:00:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Atelier : « Les coquettes » Maison des seniors – Port -République La maison des seniors PORT-REPUBLIQUE vous propose de venir vous faire maquiller pour votre soirée de la saint Sylvestre. Pour des raisons d'hygiène et d'allergies, merci de "
+    },
+    {
+      "id": "jeux-de-cartes-scrabble-2026-12-31-1330",
+      "title": "Jeux de cartes, scrabble et echecs",
+      "category": "social",
+      "date": "2026-12-31T13:30:00",
+      "location": "4 rue Charles Baudelaire - Nice",
+      "description": "Jeux de cartes, scrabble et echecs Maison des seniors – Le Ray Après-midi autour des jeux de cartes, scrabble et échecs en autonomie. 13h30-16h00 : 4 rue Charles Baudelaire - Nice"
+    },
+    {
+      "id": "atelier-les-coquettes-2026-12-31-1400",
+      "title": "Atelier : « Les coquettes »",
+      "category": "atelier",
+      "date": "2026-12-31T14:00:00",
+      "location": "12 rue Scaliéro - Nice",
+      "description": "Atelier : « Les coquettes » Maison des seniors – Port -République La maison des seniors PORT-REPUBLIQUE vous propose de venir vous faire maquiller pour votre soirée de la saint Sylvestre. Pour des raisons d'hygiène et d'allergies, merci de "
     }
   ]
 }
